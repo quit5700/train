@@ -417,5 +417,21 @@
     "source_train_minecraft": "26.2",
     "integrated_version": "0.2.42",
     "render_module": "27.1.0+5af7744b5d"
+  },
+  {
+    "minecraft": "26.4",
+    "actual_minecraft": "26.4",
+    "game": "G:\\game\\mcfabric\\.minecraft\\versions\\26.4-Fabric",
+    "profile": "G:\\game\\mcfabric\\.minecraft\\versions\\26.4-Fabric\\26.4-Fabric.json",
+    "loader": [
+      "net.fabricmc:fabric-loader:0.20.1"
+    ],
+    "fabric_api": [
+      "0.169.3+26.4"
+    ],
+    "java": {
+      "majorVersion": 25
+    },
+    "api_file": "G:\\game\\mcfabric\\.minecraft\\versions\\26.4-Fabric\\mods\\fabric-api-0.169.3+26.4.jar"
   }
 ]

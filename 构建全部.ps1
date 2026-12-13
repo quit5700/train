@@ -1,4 +1,4 @@
-param([string[]]$Minecraft = @('1.20.1','1.20.4','1.21.1','1.21.4','1.21.8','1.21.10','1.21.11','26.1.2','26.2','26.3'), [switch]$Offline, [string]$Version='0.2.42')
+param([string[]]$Minecraft = @('1.20.1','1.20.4','1.21.1','1.21.4','1.21.8','1.21.10','1.21.11','26.1.2','26.2','26.3','26.4'), [switch]$Offline, [string]$Version='0.2.43')
 $ErrorActionPreference = 'Stop'
 [Console]::OutputEncoding = [System.Text.UTF8Encoding]::new($false)
 $env:GRADLE_USER_HOME = 'H:/CodexWork/q5-gradle-cache'

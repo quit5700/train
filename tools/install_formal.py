@@ -1,7 +1,7 @@
 from pathlib import Path
 import json,zipfile,io,hashlib,os,sys,uuid,re,psutil
 sys.stdout.reconfigure(encoding='utf-8');sys.stderr.reconfigure(encoding='utf-8')
-S=Path(__file__).resolve().parent.parent;D=S.parent/'正式交付/0.2.42';V='0.2.42'
+S=Path(__file__).resolve().parent.parent;V='0.2.43';D=S.parent/'正式交付'/V
 OWN={'fabric_train_simulator','station_access'}
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def meta(p):
@@ -49,7 +49,7 @@ def check(mc,t,jar):
  return {'minecraft':mc,'game':str(game),'profile':str(t['profile']),'loader':loaders[0],'fabric_api':available['fabric-api']}
 def main():
  targets=json.loads((S/'docs/INTEGRATED_INSTALL_TARGETS.json').read_text(encoding='utf-8'));reports=json.loads((D/'正式验证汇总.json').read_text(encoding='utf-8'))
- pairs=[(t['minecraft'],g) for t in targets for g in [t]+t.get('additional_games',[])]
+ pairs=[(t['minecraft'],t) for t in targets]
  no_games([t['game'] for _,t in pairs]);prepared=[]
  for mc,t in pairs:
   jar=D/('mc'+mc)/f'fabric-train-simulator-{V}-mc{mc}-fabric.jar';assert sha(jar)==reports[mc]['runtime_sha256'];prepared.append((jar,check(mc,t,jar)))
